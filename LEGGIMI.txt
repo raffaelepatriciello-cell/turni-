@@ -1,0 +1,23 @@
+TURNI A CONFRONTO - app installabile
+====================================
+
+Contenuto: index.html (l'app), manifest.webmanifest, sw.js (funzionamento senza internet), icone.
+
+1) METTERE L'APP ONLINE (gratis, con GitHub Pages)
+   - Crea un account su github.com e un nuovo repository pubblico (es. "turni").
+   - Carica TUTTI i file di questa cartella (Add file > Upload files).
+   - Vai in Settings > Pages, scegli "Deploy from a branch", branch "main", cartella "/ (root)", Salva.
+   - Dopo uno o due minuti l'app e' all'indirizzo https://TUONOME.github.io/turni/
+
+2) INSTALLARLA SUL TELEFONO
+   - Android (Chrome): apri l'indirizzo, menu a tre puntini > "Installa app" (o "Aggiungi a schermata Home").
+   - iPhone (Safari): tasto Condividi > "Aggiungi alla schermata Home".
+
+3) (FACOLTATIVO) OTTENERE UN FILE APK
+   - Vai su pwabuilder.com, inserisci l'indirizzo dell'app, scegli Android e scarica il pacchetto.
+   - L'APK va installato a mano sul telefono (consenti "installa da fonti sconosciute").
+
+NOTE
+- I turni restano salvati nel telefono dove li inserisci. Ogni telefono ha i suoi dati.
+- Per spostarli, usa "Crea backup" e "Ripristina" nell'app.
+- La sincronizzazione tra due telefoni e' il passo successivo.
